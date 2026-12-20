@@ -63,13 +63,14 @@ The steps involved are:
 7.	Verify whether the filter satisfies the given constraints.
 
 # MATLAB CODE :
-<img width="1080" height="1920" alt="WhatsApp Image 2026-12-20 at 9 05 31 PM" src="https://github.com/user-attachments/assets/7330cf4f-65bf-4bb1-a70c-4b86ad077479" />
-<img width="1080" height="1920" alt="WhatsApp Image 2026-12-20 at 9 05 39 PM" src="https://github.com/user-attachments/assets/7b119ec1-8428-4ce9-bd0c-2c62dcc864a8" />
-<img width="1080" height="1920" alt="WhatsApp Image 2026-12-20 at 9 05 45 PM" src="https://github.com/user-attachments/assets/910618b0-a5e0-40b5-a5b5-4ffb8ff0ef3e" />
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/889d49a5-2786-48a7-84d8-041b946a01cd" />
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/35390179-e067-4cb0-a12c-b5586f97cfad" />
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/3b93c084-81be-4391-9a64-dd92370a6a46" />
 
 
 # OUTPUT GRAPH :
-<img width="1080" height="1920" alt="WhatsApp Image 2026-12-20 at 9 05 58 PM" src="https://github.com/user-attachments/assets/a6893137-fb81-4442-a539-52d5e5667bd1" />
+
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/1ed318ac-7f4e-413d-b1c4-9a4a53e6a97b" />
 
 # RESULT:
 A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
